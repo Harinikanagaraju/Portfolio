@@ -1,0 +1,49 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+        <table border="2">
+            <tr>
+                <th>S.no</th><th>Items</th><th>cost</th>    
+            </tr>
+            <tr>
+                <td>1.</td><td>Shawarma</td><td>$80</td>
+            </tr>
+        </center>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Modal Example</title>
+</head>
+<body>
+
+<button id="openBtn">Open</button>
+
+<div id="modal" style="display:none; border:1px solid black; padding:20px; width:200px;">
+  <p>Hello Modal</p>
+  <button id="closeBtn">Close</button>
+</div>
+
+<script>
+  const openBtn = document.getElementById("openBtn");
+  const closeBtn = document.getElementById("closeBtn");
+  const modal = document.getElementById("modal");
+
+  openBtn.onclick = () => {
+    modal.style.display = "block";
+  };
+
+  closeBtn.onclick = () => {
+    modal.style.display = "none";
+  };
+</script>
+
+</body>
+</html>

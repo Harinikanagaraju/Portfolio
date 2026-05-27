@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var fruits=["Apple","Banana","Gooseberry"]
+        document.write("Fruits:"+fruits)
+        var colors=["Blue","Red","Black","White"]
+        document.write("Colors"+colors +"<br>")
+        document.write("First color:"+colors[0] +"<br>")
+        document.write("Last color:"+colors[3]+"<br>")
+        colors.push("Violet")
+        document.write("Updated Colors:"+colors +"<br>")
+        colors.reverse()
+        document.write("Reversed:"+colors +"<br>")
+        colors.splice(2,1)
+        document.write("particular color:"+colors +"<br>")
+        var num=[10,20,30,40]
+        for(var i=0;i<num.length;i++){
+            document.write(num[i]+"<br>")
+        }
+        var student=["Hari","Goki"]
+        student.push("Anu")
+        document.write("Students:"+student+"<br>")
+        var text="JavaScript"
+        document.write("Index:"+text +"<br>")
+        document.write("Length:"+text.length +"<br>")
+        var students=["Ravi","Praveen"]
+        students.push("Kumar")
+        document.write("Students:"+students+"<br>")
+        var marks=[50,80,70]
+        var sum=0
+        for(var i=0;i<marks.length;i++){
+            sum+=marks[i]
+        document.write("Marks:"+sum)
+        }
+        var marks = [50, 60, 70];
+        var sum = 0; 
+        for(var i = 0; i < marks.length; i++) { 
+            sum += marks[i];
+         } 
+            document.write("Total Marks: " + sum); 
+        </script>
+</body>
+</html>

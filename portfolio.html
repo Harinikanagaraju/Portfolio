@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harini KS | Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f5f5f5;
+      color:#222;
+      line-height:1.6;
+    }
+
+    header{
+      background:#111;
+      color:white;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+    }
+
+    header h1{
+      font-size:28px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:20px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#25b7ca;
+    }
+
+    .hero{
+      height:90vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(to right,#111,#333);
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h2{
+      font-size:45px;
+    }
+
+    .hero-content span{
+      color:#00bcd4;
+    }
+
+    .hero-content p{
+      margin-top:15px;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:20px;
+      padding:12px 25px;
+      background:#00bcd4;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#0097a7;
+    }
+
+    section{
+      padding:60px 10%;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:40px;
+      font-size:32px;
+      color:#111;
+    }
+
+    .about p{
+      max-width:800px;
+      margin:auto;
+      text-align:center;
+      font-size:18px;
+    }
+
+    .skills-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:20px;
+    }
+
+    .skill-box{
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      text-align:center;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .skill-box:hover{
+      transform:translateY(-5px);
+    }
+
+    .project{
+      background:white;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      max-width:800px;
+      margin:auto;
+    }
+
+    .education-item{
+      background:white;
+      margin-bottom:20px;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin:10px 0;
+      font-size:18px;
+    }
+
+    footer{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:30px;
+    }
+
+    @media(max-width:768px){
+      .hero-content h2{
+        font-size:32px;
+      }
+
+      header{
+        flex-direction:column;
+      }
+
+      nav{
+        margin-top:10px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>HARINI KS</h1>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Hello, I'm <span>Harini KS</span></h2>
+      <p>Python Full Stack Developer</p>
+
+      <a href="#contact" class="btn">Hire Me</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <h2 class="section-title">About Me</h2>
+
+    <p>
+      Aspiring Python Full Stack Developer with knowledge in frontend technologies 
+      like HTML, CSS, JavaScript and backend development using Python and Django.
+      Passionate about building responsive and user-friendly web applications 
+      with clean and scalable code practices.
+    </p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-box">
+        <h3>Frontend</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Backend</h3>
+        <p>Python, Django</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Database</h3>
+        <p>MySQL, MongoDB</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Tools</h3>
+        <p>VS Code</p>
+      </div>
+
+      <div class="skill-box">
+        <h3>Soft Skills</h3>
+        <p>Teamwork, Problem Solving, Quick Learner</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project">
+      <h3>Student Management System</h3>
+
+      <p>
+        Developed a student management system using C programming 
+        to manage student marks and results.
+      </p>
+
+      <ul>
+        <li>Implemented adding and displaying student details</li>
+        <li>Calculated results automatically</li>
+        <li>Used file handling for data storage</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+
+    <div class="education-item">
+      <h3>Sethu Institute of Technology</h3>
+      <p>B.E Computer Science Engineering (2024 - 2028)</p>
+      <p>CGPA: 8.6 / 10</p>
+    </div>
+
+    <div class="education-item">
+      <h3>Good Shepherd Matric Hr. Sec School</h3>
+      <p>HSC - 2024</p>
+    </div>
+
+    <div class="education-item">
+      <h3>Sri Sarada Vidhyavanam Girls Matric Hr. School</h3>
+      <p>SSLC - 2022</p>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section>
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="education-item">
+      <p>AI Engineer Internship - temprl.pro</p>
+      <p>C and C++ Programming - SSI</p>
+      <p>Python Full Stack Development- Innovel</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>📞 6383524570</p>
+    <p>📧 kanagarajuharini@gmail.com</p>
+    <p>📍 Thathaneri Bharathi Nagar, Madurai</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Harini KS | Portfolio Website</p>
+  </footer>
+
+  <script>
+    // Smooth scrolling effect
+
+    const links = document.querySelectorAll('nav a');
+
+    links.forEach(link => {
+      link.addEventListener('click', function(e){
+        e.preventDefault();
+
+        const targetId = this.getAttribute('href');
+        const targetSection = document.querySelector(targetId);
+
+        targetSection.scrollIntoView({
+          behavior:'smooth'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

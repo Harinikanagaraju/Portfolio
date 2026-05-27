@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harini KS | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      scroll-behavior:smooth;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+
+    .bg{
+      position:fixed;
+      width:100%;
+      height:100vh;
+      z-index:-1;
+      overflow:hidden;
+    }
+
+    .circle{
+      position:absolute;
+      border-radius:50%;
+      background:rgba(0,255,255,0.15);
+      animation:float 10s infinite linear;
+      filter:blur(10px);
+    }
+
+    .circle:nth-child(1){
+      width:300px;
+      height:300px;
+      top:10%;
+      left:5%;
+    }
+
+    .circle:nth-child(2){
+      width:200px;
+      height:200px;
+      bottom:10%;
+      right:10%;
+      animation-duration:15s;
+    }
+
+    .circle:nth-child(3){
+      width:150px;
+      height:150px;
+      top:50%;
+      left:50%;
+      animation-duration:12s;
+    }
+
+    @keyframes float{
+      0%{transform:translateY(0px) rotate(0deg);}
+      50%{transform:translateY(-40px) rotate(180deg);}
+      100%{transform:translateY(0px) rotate(360deg);}
+    }
+
+    /* Navbar */
+
+    nav{
+      width:100%;
+      padding:20px 10%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:fixed;
+      top:0;
+      background:rgba(255,255,255,0.05);
+      backdrop-filter:blur(10px);
+      z-index:1000;
+    }
+
+    nav h1{
+      color:#00ffff;
+      font-size:28px;
+    }
+
+    nav ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    nav ul li a{
+      color:white;
+      text-decoration:none;
+      transition:0.3s;
+    }
+
+    nav ul li a:hover{
+      color:#00ffff;
+    }
+
+    /* Hero Section */
+
+    .hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:100px 10%;
+  text-align:center;
+    }
+    .hero-text{
+  max-width:700px;
+}
+
+    @keyframes rotate3d{
+      from{
+        transform:rotateY(-10deg);
+      }
+      to{
+        transform:rotateY(10deg);
+      }
+    }
+
+    .hero h2{
+      font-size:60px;
+      margin-bottom:10px;
+    }
+
+    .hero h2 span{
+      color:#00ffff;
+    }
+
+    .hero p{
+      font-size:20px;
+      color:#cbd5e1;
+      margin-bottom:30px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:14px 35px;
+      background:#00ffff;
+      color:#000;
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.4s;
+      box-shadow:0 0 20px #00ffff;
+    }
+
+    .btn:hover{
+      transform:scale(1.1);
+    }
+
+    /* Sections */
+
+    section{
+      padding:80px 10%;
+    }
+
+    .title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#00ffff;
+    }
+
+    .card-container{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      backdrop-filter:blur(10px);
+      border-radius:20px;
+      padding:30px;
+      transition:0.5s;
+      transform-style:preserve-3d;
+    }
+
+    .card:hover{
+      transform:rotateY(10deg) translateY(-10px);
+      box-shadow:0 0 25px rgba(0,255,255,0.4);
+    }
+
+    .card h3{
+      color:#00ffff;
+      margin-bottom:15px;
+    }
+
+    .skills span{
+      display:inline-block;
+      background:#00ffff;
+      color:#000;
+      padding:2px 15px;
+      border-radius:10px;
+      margin:8px;
+      font-weight:600;
+    }
+
+    /* Contact */
+
+    .contact{
+      text-align:center;
+    }
+
+    .contact p{
+      margin:10px 0;
+      font-size:18px;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#020617;
+      margin-top:50px;
+      color:#94a3b8;
+    }
+
+    /* Responsive */
+
+    @media(max-width:768px){
+
+      .hero h2{
+        font-size:40px;
+      }
+
+      nav{
+        flex-direction:column;
+        gap:10px;
+      }
+
+      nav ul{
+        gap:15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background -->
+  <div class="bg">
+    <div class="circle"></div>
+    <div class="circle"></div>
+    <div class="circle"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav>
+    <h1>Harini KS</h1>
+
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+
+  <section class="hero">
+    <div class="hero-content">
+
+
+<section class="hero">
+  <div class="hero-content">
+
+    <h2>Hello, I'm <span>Harini KS</span></h2>
+
+    <p>Python Full Stack Developer</p>
+
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+</section>
+    
+  <!-- About -->
+
+  <section id="about">
+    <h2 class="title">About Me</h2>
+
+    <div class="card">
+      <p>
+        Aspiring Python Full Stack Developer with knowledge of frontend technologies 
+        such as HTML, CSS and JavaScript and backend development using Python & Django.
+        Passionate about building responsive and user-friendly applications with clean UI design.
+      </p>
+    </div>
+  </section>
+
+  <
+
+  <section id="skills">
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="card skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Python</span>
+      <span>Django</span>
+      <span>MySQL</span>
+      <span>MongoDB</span>
+      <span>C</span>
+      <span>C++</span>
+    </div>
+  </section>
+
+  <!-- Education -->
+
+  <section id="education">
+    <h2 class="title">Education</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>B.E Computer Science Engineering</h3>
+        <p>Sethu Institute of Technology</p>
+        <p>2024 - 2028</p>
+        <p>CGPA : 8.6/10</p>
+      </div>
+
+      <div class="card">
+        <h3>HSC</h3>
+        <p>Good Shepherd Matric Hr. Sec. School</p>
+        <p>2024</p>
+      </div>
+
+      <div class="card">
+        <h3>SSLC</h3>
+        <p>Sri Sarada Vidhyavanam Girls School</p>
+        <p>2022</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+
+  <section id="projects">
+    <h2 class="title">Projects</h2>
+
+    <div class="card">
+      <h3>Student Management System</h3>
+
+      <p>
+        Developed a student management system using C programming.
+        Implemented functions for adding, displaying and calculating results.
+        Used file handling to store and retrieve student data.
+      </p>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+
+  <section>
+    <h2 class="title">Certifications</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>AI Engineer Internship</h3>
+        <p>temprl.pro</p>
+      </div>
+
+      <div class="card">
+        <h3>C & C++ Programming</h3>
+        <p>SSI</p>
+      </div>
+
+      <div class="card">
+        <h3>Python Full Stack</h3>
+        <p>Innovel</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact" class="contact">
+    <h2 class="title">Contact Me</h2>
+
+    <div class="card">
+      <h3>Let's work Together✨</h3>
+      <p>📞 6383524570</p>
+      <p>📧 kanagarajuharini@gmail.com</p>
+      <p>📍 Madurai, Tamil Nadu</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Harini KS | Portfolio Website
+  </footer>
+
+  <script>
+
+    // Scroll Animation
+
+    const cards = document.querySelectorAll('.card');
+
+    window.addEventListener('scroll', () => {
+
+      cards.forEach(card => {
+
+        const cardTop = card.getBoundingClientRect().top;
+
+        if(cardTop < window.innerHeight - 100){
+          card.style.opacity = "1";
+          card.style.transform = "translateY(0)";
+        }
+
+      });
+
+    });
+
+    cards.forEach(card => {
+      card.style.opacity = "0";
+      card.style.transform = "translateY(50px)";
+      card.style.transition = "0.8s";
+    });
+
+  </script>
+
+</body>
+</html>

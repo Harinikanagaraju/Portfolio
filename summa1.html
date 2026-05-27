@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- example-1
+    <button id="bg">Change Background</button> 
+    <script> document.getElementById("bg").onclick = function ()
+     {   document.body.style.backgroundColor = "lightblue";
+       }; 
+        </script>   -->
+    <!-- example-2 -->
+        <!-- <input type="password" id="pwd">
+        <button id="show">Show</button>  
+        <script> document.getElementById("show").onclick = function () { 
+        let pwd = document.getElementById("pwd");   
+        pwd.type = pwd.type === "password" ? "text" : "password";  
+        };
+        </script>   -->
+    <!-- example-3
+    <textarea id="text"></textarea>  
+    <p>Characters: <span id="count">0</span></p>  
+    <script> document.getElementById("text").addEventListener("input", function () 
+    {   
+        document.getElementById("count").innerText = this.value.length;  });  
+        </script>   -->
+        <!-- example-4
+        <input id="item">  
+        <button>Add</button>  
+        <ul id="list"></ul>  
+        <script> 
+        document.querySelector("button").onclick = function () {   
+        let value = document.getElementById("item").value;   
+        let li = document.createElement("li");   
+        li.innerText = value;   
+        document.getElementById("list").appendChild(li);  };  
+        </script>   -->
+        <!-- example-5
+        <img id="img" src="https://cdn.dribbble.com/userupload/10714983/file/original-b95e8246ae5c78567af84feabe2c329e.jpg" width="500"> 
+        <button>Change Image</button>  
+        <script> document.querySelector("button").onclick = function () {   
+            document.getElementById("img").src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgdeQK3j80msFsD1EfQR_fdwjRbuScEWF5ag&s"; 
+             };  
+             </script>   -->
+        <!-- example-6
+        <input id="email" placeholder="Enter email">  <button>Submit</button>  <p id="error"></p> 
+        <script> 
+        document.querySelector("button").onclick = function ()
+         {   
+            let email = document.getElementById("email").value;  
+            if (email === "") {     
+            document.getElementById("error").innerText = [Document title]  "Email required!";  }  
+            };  
+            </script>   -->
+        <!-- example-7
+        <p class="box">One</p> 
+        <p class="box">Two</p>  
+        <button>Change All</button>  
+        <script> document.querySelector("button").onclick = function () 
+        {   
+            let items = document.querySelectorAll(".box");   
+        items.forEach(el => el.style.color = "green");  
+        };  
+        </script>   -->
+        <!-- example-8
+        <input id="check" type="checkbox"> I agree  
+        <button id="btn" disabled>Submit</button>  
+        <script> document.getElementById("check").addEventListener("change", function () 
+        {  
+             document.getElementById("btn").disabled = !this.checked;  
+             });  
+        </script>   -->
+        <!-- example-9(Text change)
+        <p id="hover">Hover over me</p> 
+        <script> 
+        let p = document.getElementById("hover");  
+        p.onmouseover = () => p.innerText = "Mouse Over!"; 
+         p.onmouseout  = () => p.innerText = "Hover over me";  
+        </script>   -->
+        <!-- example-10(select)
+        <select id="course">  <option>JavaScript</option>  
+        <option>Python</option>  </select> 
+         <p id="out"></p>  
+         <script> 
+        document .getElementById("course").onchange = function () {   
+        document.getElementById("out").innerText = this.value;  };  
+        </script>   -->
+        <!-- example-11(Timing)
+        <h2 id="clock"></h2>  <script> setInterval(() => {  
+            let time = new Date().toLocaleTimeString();   
+            document.getElementById("clock").innerText = time;  }, 1000);  
+            </script>   -->
+        <!-- example-12
+        <ul id="list">  
+        <li>Apple</li>  
+        <li>Banana</li>  </ul>  
+        <button>Remove Last</button>  
+        <script> document.querySelector("button").onclick = function () {   
+            let list = document.getElementById("list");   
+            list.removeChild(list.lastElementChild);  };  
+         </script> -->
+        <!--example-13
+        <p id="txt">Increase my size</p>  <button>+</button> 
+        <script> 
+        let size = 16; 
+        document.querySelector("button").onclick = function () {  
+            size += 2;  
+            document.getElementById("txt").style.fontSize = size + "px";  
+            };  
+        </script> 
+        <p id="txt1">decrease my size</p>  <button>-</button> 
+        <script> 
+        let size1 = 16; 
+        document.querySelector("button").onclick = function () {  
+            size1 -= 2;  
+            document.getElementById("txt1").style.fontSize = size1 + "px";  
+            };  
+        </script>  -->
+        <!-- example-14
+        <button id="theme">Dark Mode</button>  
+        <script>  document.getElementById("theme").onclick = function () {   
+            document.body.classList.toggle("dark");  
+        };  
+        </script>  
+        <style> .dark {    
+            background: black;   color: white;  }  
+            </style>   -->
+        <button id="open">Open</button>  
+        <div id="modal" style="display:none;">  
+            <p>Hello Modal</p>  <button id="close">Close</button> </div>  
+        <script> open.onclick = () => modal.style.display = 
+        "block"; close.onclick = () => modal.style.display = 
+        "none"; 
+     </script>
+</body>
+</html>

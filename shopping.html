@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping App</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:grey;
+    }
+
+    header{
+      background:black;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    .products{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+      flex-wrap:wrap;
+      padding:40px;
+    }
+
+    .card{
+      background:white;
+      width:250px;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .card img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+    }
+
+    .card h2,
+    .card p{
+      padding:10px;
+      text-align:center;
+    }
+
+    .card button{
+      width:90%;
+      margin:10px;
+      padding:10px;
+      border:none;
+      background:orange;
+      color:white;
+      font-size:16px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .card button:hover{
+      background:darkorange;
+    }
+
+    .cart{
+      background:white;
+      margin:20px;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    #cart-items li{
+      margin:10px 0;
+      display:flex;
+      justify-content:space-between;
+    }
+
+    .remove{
+      background:red;
+      color:white;
+      border:none;
+      padding:5px 10px;
+      cursor:pointer;
+      border-radius:5px;
+    }
+
+    .order-btn{
+      margin-top:20px;
+      padding:10px 20px;
+      background:green;
+      color:white;
+      border:none;
+      border-radius:5px;
+      cursor:pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>🛒Shopping App</h1>
+  </header>
+
+  <section class="products">
+
+    <!-- Shoe -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=800" alt="">
+      <h2>Shoes</h2>
+      <p>₹1500</p>
+      <button onclick="addToCart('Shoes',1500)">Add to Cart</button>
+    </div>
+    <!-- Bracelet -->
+     <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwuWcMvIn5w9BzyLXmK9Dib8tlVCUCdkkX7A&s" alt="">
+      <h2>Bracelets</h2>
+      <p>₹700</p>
+      <button onclick="addToCart('Bracelet',700)">Add to Cart</button>
+    </div>
+
+
+    <!-- Watch -->
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?q=80&w=800" alt="">
+      <h2>Watch</h2>
+      <p>₹2500</p>
+      <button onclick="addToCart('Watch',2500)">Add to Cart</button>
+    </div>
+
+      <!-- wall stickers -->
+     <div class="card">
+      <img src="https://i.pinimg.com/236x/6a/3e/6b/6a3e6b90fc41c37fbb191307e700bb74.jpg" alt="">
+      <h2>Wall Stickers</h2>
+      <p>₹500</p>
+      <button onclick="addToCart('Wall Sticker',500)">Add to Cart</button>
+    </div>
+
+    <!-- Helmet -->
+    <div class="card">
+      <img src="https://cdn.dotpe.in/longtail/store-items/6118637/YbfpD2Rr.jpeg" alt="">
+      <h2>Helmet</h2>
+      <p>₹1800</p>
+      <button onclick="addToCart('Helmet',1800)">Add to Cart</button>
+    </div>
+    <!-- ear Ring -->
+     <div class="card">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV1IbGKrm7QazU422Kwz_ZMEJyuFg6MTIcqg&s" alt="">
+      <h2>Ear Ring</h2>
+      <p>₹1000</p>
+      <button onclick="addToCart('EarRing',1000)">Add to Cart</button>
+    </div>
+
+    <!-- Camera -->
+    <div class="card">
+      <img src="https://i.pinimg.com/originals/64/9a/35/649a353a647a47ce9b44885bb7e10c93.jpg" alt="">
+      <h2>Camera</h2>
+      <p>4000></p>
+      <button onclick="addToCart('Camera',4000)">Add to Cart</button>
+    </div>
+
+    <!-- slippers -->
+    <div class="card">
+      <img src="https://assets.ajio.com/medias/sys_master/root/20241204/x32m/675074880f47f80c87d66337/-473Wx593H-700877234-multi-MODEL.jpg" alt="">
+      <h2>Slippers</h2>
+      <p>900</p>
+      <button onclick="addToCart('slippers',900)">Add to Cart</button>
+    </div>
+
+    <!-- bottles -->
+    <div class="card">
+      <img src="https://m.media-amazon.com/images/I/71zkzx-VtyL._AC_UF1000,1000_QL80_DpWeblab_.jpg" alt="">
+      <h2>Water Bottles</h2>
+      <p>800</p>
+      <button onclick="addToCart('Bottles',800)">Add to Cart</button>
+    </div>
+
+    <!-- Phone case -->
+    <div class="card">
+      <img src="https://mymerchandize.com/cdn/shop/products/A-_298.jpg?v=1641221155" alt="">
+      <h2>Mobile Case</h2>
+      <p>500</p>
+      <button onclick="addToCart('Case',500)">Add to Cart</button>
+    </div>
+  </section>
+
+  <section class="cart">
+    <h2>Cart Items</h2>
+
+    <ul id="cart-items"></ul>
+
+    <h3>Total: ₹<span id="total">0</span></h3>
+
+    <button class="order-btn" onclick="placeOrder()">
+      Place Order
+    </button>
+  </section>
+
+  <script>
+    let cart = [];
+    let total = 0;
+
+    function addToCart(name, price){
+
+      cart.push({
+        name:name,
+        price:price
+      });
+
+      total += price;
+
+      updateCart();
+    }
+
+    function removeItem(index){
+
+      total -= cart[index].price;
+
+      cart.splice(index,1);
+
+      updateCart();
+    }
+
+    function updateCart(){
+
+      let cartItems = document.getElementById("cart-items");
+
+      cartItems.innerHTML = "";
+
+      cart.forEach((item,index)=>{
+
+        cartItems.innerHTML += `
+          <li>
+            ${item.name} - ₹${item.price}
+            <button class="remove" onclick="removeItem(${index})">
+              Remove
+            </button>
+          </li>
+        `;
+      });
+
+      document.getElementById("total").innerText = total;
+    }
+
+    function placeOrder(){
+
+      if(cart.length === 0){
+        alert("Cart is empty!");
+        return;
+      }
+
+      alert("🎉 Order Placed Successfully!");
+
+      cart = [];
+      total = 0;
+
+      updateCart();
+    }
+  </script>
+
+</body>
+</html>

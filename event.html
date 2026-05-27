@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- example-1
+    <button id="btn">Click Me</button>
+<script>
+    document.getElementById("btn").addEventListener("click", function () {
+    alert("Button was clicked!");
+    });
+</script> -->
+<!-- example-2(Move mouse+Increasefont size)
+    <p id="text">move mouse over me</p>
+    <button>+</button> 
+    <script>
+        document.getElementById("text").addEventListener("mouseover",function(){
+             this.style.color="blue"
+        });
+        let size = 16; 
+        document.querySelector("button").onclick = function () {  
+            size += 2;  
+            document.getElementById("text").style.fontSize = size + "px";  
+            };  
+    </script> -->
+    <!-- example-3
+    <input type="text" id="box" placeholder="Type something">
+    <script>
+        document.getElementById("box").addEventListener("keydown",function(){
+            document.write("Key pressed") //console.log use panna access aagum 
+        })
+    </script> -->
+    <!-- example-4
+    <form id="myForm">
+    <input type="text" required>
+     <button type="submit">Submit</button>
+    </form>
+    <script>
+    document.getElementById("myForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Form submitted!");
+});
+</script> -->
+<!-- example-5
+<script>
+window.addEventListener("load", function () {
+ console.log("Page loaded successfully");
+});
+</script> //NOT WORKING -->
+</body>
+</html>
